@@ -1,0 +1,6 @@
+project_root: .
+raw_data_dir: data/raw
+extracted_data_dir: data/extracted
+output_dir: outputs
+submission_dir: outputs/submissions
+model_dir: outputs/models

@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+kaggle.json
+access_token
+.kaggle/
+
+# Kaggle competition data: do not commit or redistribute
+data/raw/*
+data/extracted/*
+!data/raw/.gitkeep
+!data/extracted/.gitkeep
+
+# Large ML artifacts
+outputs/*
+!outputs/.gitkeep
+!outputs/submissions/
+!outputs/submissions/.gitkeep
+!outputs/models/
+!outputs/models/.gitkeep
+outputs/submissions/*
+!outputs/submissions/.gitkeep
+outputs/models/*
+!outputs/models/.gitkeep
+
+# Logs and experiment tracking
+logs/*
+!logs/.gitkeep
+mlruns/
+wandb/
+lightning_logs/
+runs/
+
+# Model/checkpoint formats
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.h5
+*.safetensors
+
+# Archives and large generated files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.parquet
+*.feather
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+{
+  "data_dir": "data/extracted",
+  "model_path": "outputs/models/baseline_logreg.joblib",
+  "submission_path": "outputs/submissions/submission.csv",
+  "image_size": 64,
+  "csv_image_columns": ["image", "image_path", "file", "filename", "path"],
+  "csv_label_columns": ["label", "target", "class", "is_fraud", "fraud"],
+  "id_columns": ["id", "image_id", "file", "filename"],
+  "prediction_column": "label"
+}

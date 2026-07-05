@@ -1,0 +1,13 @@
+image_size: 320
+batch_size: 4
+epochs: 3
+learning_rate: 0.0003
+num_workers: 0
+seed: 42
+debug_sample_size: 1000
+freeze_backbone: true
+mixed_precision: true
+model_name: resnet18
+model_path: outputs/models/image_baseline.pt
+label_mapping_path: outputs/models/label_mapping.json
+metrics_path: outputs/image_baseline_metrics.json
